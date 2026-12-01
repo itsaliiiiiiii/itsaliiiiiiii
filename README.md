@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/itsaliiiiiiii/Mixed-Releases">Mixed</a> ·
+  <a href="https://www.aliharit.online">Website</a> ·
   <a href="https://www.linkedin.com/in/aliharit">LinkedIn</a> ·
   <a href="https://nsayblik.com/itsali">Nsayblik</a>
 </p>
